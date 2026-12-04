@@ -62,6 +62,7 @@ export default function DayCell({ cell }: { cell: CalendarCell }) {
               <Sweet day={day} />
             </span>
             <span className="ptitle">{titleText}</span>
+            <span className="pauthor">{authorName}</span>
             <span className="meta">
               <span>
                 <CommentIcon />
